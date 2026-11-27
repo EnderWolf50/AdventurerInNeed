@@ -14,15 +14,21 @@
 
 ## Build and package
 
-Build command: Not recorded.
+Build command, run from the repository root:
 
-Last verified build: Not recorded.
+```bash
+dotnet restore AdventurerInNeed.csproj --locked-mode "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+dotnet build AdventurerInNeed.csproj -c Release --no-restore "-p:DalamudLibPath=$DALAMUD_HOME/" --nologo
+```
 
-Deployed copy (manifest file dated 2026-07-31):
+Last verified build: 2026-11-27, commit `4749f31a9`:
 
 - `DalamudApiLevel`: 13.
 - `AssemblyVersion`: 1.5.0.4.
-- Whether it was built with the uncommitted change: Not recorded.
+- Package: `bin/Release/AdventurerInNeed/latest.zip`.
+- `latest.zip` SHA-256: `72bced9423dad62cf5918e5ca161f96e1fedc33a7488e7adda15024446c8ab6b`.
+
+Deployed on 2026-11-27 to `<deployRoot>/AdvanturerInNeed`, every file verified by SHA-256 against the Release output, with the package subfolder excluded. `<deployRoot>` is the machine's plugin collection folder, recorded in the home repo's gitignored `.local/dalamud.json`.
 
 ## Runtime verification
 
