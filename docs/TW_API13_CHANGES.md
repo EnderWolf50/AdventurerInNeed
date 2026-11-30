@@ -11,6 +11,7 @@
 ## Changes
 
 - `AdventurerInNeed.cs` (`4749f31`): adds `using ContentRoulette = Lumina.Excel.Sheets.ContentRoulette;`. The FFXIVClientStructs build under `DalamudLibPath` defines `FFXIVClientStructs.FFXIV.Client.Game.UI.ContentRoulette`, and this file imports both that namespace and `Lumina.Excel.Sheets`, so the bare name is ambiguous; the alias binds it to the Lumina sheet. Whether the clash comes from the Taiwan API 13 ClientStructs specifically: Not recorded.
+- Traditional Chinese (Taiwan) interface localization: added `Loc.cs`, embedded `Localization/zh-TW.json` (26 catalog entries) in `AdventurerInNeed.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, added `PreferredRoleExtensions.ToDisplayName` in `PreferredRoleList.cs`, and wrapped player-facing UI/chat/command-help strings in `AdventurerInNeed.cs` and `AdventurerInNeedConfig.cs` with `Loc.T`/`Loc.F` (active only when Dalamud's `UiLanguage == "tw"`, falling back to English otherwise). Hard-coded `description` and `punchline` in `AdventurerInNeed.yaml`.
 
 ## Build and package
 
@@ -34,7 +35,9 @@ Deployed on 2026-11-27 to `<deployRoot>/AdvanturerInNeed`, every file verified b
 
 Confirmed in game: Not recorded.
 
-Pending in the Taiwan client: plugin load and the roulette role-bonus alert.
+Pending in the Taiwan client:
+- Plugin load and the roulette role-bonus alert.
+- With Dalamud language set to `tw`, open `/pbonus` and verify the config window (headers, tooltips, role names, Yes/No status) and chat role-bonus alert display in Traditional Chinese; then switch Dalamud to English and verify the UI and alerts revert to English.
 
 ## Rebase policy
 

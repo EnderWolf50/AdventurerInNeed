@@ -10,6 +10,15 @@ namespace AdventurerInNeed {
         DPS = 3,
     }
 
+    internal static class PreferredRoleExtensions {
+        public static string ToDisplayName(this PreferredRole role) => role switch {
+            PreferredRole.Tank => Loc.T("Tank"),
+            PreferredRole.Healer => Loc.T("Healer"),
+            PreferredRole.DPS => Loc.T("DPS"),
+            _ => Loc.T("Unknown"),
+        };
+    }
+
     [StructLayout(LayoutKind.Sequential)]
     internal class PreferredRoleList {
         [MarshalAs(UnmanagedType.ByValArray, SizeConst = 11)]

@@ -45,9 +45,11 @@ namespace AdventurerInNeed {
             cfPreferredRoleChangeHook?.Disable();
             cfPreferredRoleChangeHook?.Dispose();
             RemoveCommands();
+            Loc.Dispose();
         }
 
         public AdventurerInNeed() {
+            Loc.Init(PluginInterface);
             this.PluginConfig = (AdventurerInNeedConfig) PluginInterface.GetPluginConfig() ?? new AdventurerInNeedConfig();
             this.PluginConfig.Init(this);
 
@@ -149,12 +151,12 @@ namespace AdventurerInNeed {
                     new UIForegroundPayload(500),
                     new TextPayload(roulette.Name.ExtractText()),
                     new UIForegroundPayload(0),
-                    new TextPayload(" needs a "),
+                    new TextPayload(Loc.T(" needs a ")),
                     new IconPayload(icon),
                     new UIForegroundPayload(roleForegroundColor),
-                    new TextPayload(role.ToString()),
+                    new TextPayload(role.ToDisplayName()),
                     new UIForegroundPayload(0),
-                    new TextPayload("."),
+                    new TextPayload(Loc.T(".")),
                 };
 
                 var seString = new SeString(payloads);
@@ -174,7 +176,7 @@ namespace AdventurerInNeed {
 
         public void SetupCommands() {
             CommandManager.AddHandler("/pbonus", new Dalamud.Game.Command.CommandInfo(OnConfigCommandHandler) {
-                HelpMessage = $"Open config window for {this.Name}",
+                HelpMessage = Loc.F("Open config window for {0}", this.Name),
                 ShowInHelp = true
             });
         }

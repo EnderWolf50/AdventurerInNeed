@@ -1,5 +1,5 @@
 name: Adventurer in Need
 author: Caraxi
-description: Receive a notification when a duty roulette is in need of a role. /pbonus to setup
-punchline: Receive a notification when a duty roulette is in need of a role.
+description: 當隨機任務有職能需求時接收通知。使用 /pbonus 進行設定
+punchline: 當隨機任務有職能需求時接收通知。
 repo_url: https://github.com/Caraxi/AdventurerInNeed

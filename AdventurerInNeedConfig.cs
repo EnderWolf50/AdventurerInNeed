@@ -49,16 +49,16 @@ namespace AdventurerInNeed {
 
             ImGui.SetNextWindowSize(new Vector2(420 * scale, 350 * scale), ImGuiCond.FirstUseEver);
             ImGui.SetNextWindowSizeConstraints(new Vector2(420 * scale, 350 * scale), new Vector2(640 * scale, 650 * scale));
-            ImGui.Begin($"{plugin.Name} Config", ref drawConfig, ImGuiWindowFlags.NoCollapse);
+            ImGui.Begin(Loc.F("{0} Config", plugin.Name), ref drawConfig, ImGuiWindowFlags.NoCollapse);
 
 #if DEBUG
             var alwaysShowAlert = AlwaysShowAlert;
-            if (ImGui.Checkbox("Debug: Always Alert", ref alwaysShowAlert)) {
+            if (ImGui.Checkbox(Loc.T("Debug: Always Alert"), ref alwaysShowAlert)) {
                 AlwaysShowAlert = alwaysShowAlert;
                 Save();
             }
 
-            if (ImGui.Button("Debug: Print All Alerts")) {
+            if (ImGui.Button(Loc.T("Debug: Print All Alerts"))) {
                 foreach (var r in plugin.RouletteList) {
                     if (r.ContentRouletteRoleBonus.RowId > 0) {
                         try {
@@ -74,7 +74,7 @@ namespace AdventurerInNeed {
 #endif
 
             var inGameAlerts = InGameAlert;
-            if (ImGui.Checkbox("Send alerts in game chat.", ref inGameAlerts)) {
+            if (ImGui.Checkbox(Loc.T("Send alerts in game chat."), ref inGameAlerts)) {
                 InGameAlert = inGameAlerts;
                 Save();
             }
@@ -84,13 +84,13 @@ namespace AdventurerInNeed {
 
             var selectedDetails = ChatType.GetDetails();
 
-            if (ImGui.BeginCombo("###chatType", ChatType == XivChatType.None ? "Any" : (selectedDetails == null ? ChatType.ToString() : selectedDetails.FancyName))) {
+            if (ImGui.BeginCombo("###chatType", ChatType == XivChatType.None ? Loc.T("Any") : (selectedDetails == null ? ChatType.ToString() : selectedDetails.FancyName))) {
 
                 foreach (var chatType in ((XivChatType[]) Enum.GetValues(typeof(XivChatType)))) {
 
                     var details = chatType.GetDetails();
 
-                    if (ImGui.Selectable(chatType == XivChatType.None ? "Any" : (details == null ? chatType.ToString() : details.FancyName), chatType == ChatType)) {
+                    if (ImGui.Selectable(chatType == XivChatType.None ? Loc.T("Any") : (details == null ? chatType.ToString() : details.FancyName), chatType == ChatType)) {
                         ChatType = chatType;
                         Save();
                     }
@@ -111,19 +111,19 @@ namespace AdventurerInNeed {
             ImGui.SetColumnWidth(5, 80f * scale);
             ImGui.SetColumnWidth(6, 80f * scale);
 
-            ImGui.Text("Alerts");
+            ImGui.Text(Loc.T("Alerts"));
             ImGui.NextColumn();
-            ImGui.Text("Roulette");
+            ImGui.Text(Loc.T("Roulette"));
             ImGui.NextColumn();
-            ImGui.Text("T");
+            ImGui.Text(Loc.T("T"));
             ImGui.NextColumn();
-            ImGui.Text("H");
+            ImGui.Text(Loc.T("H"));
             ImGui.NextColumn();
-            ImGui.Text("D");
+            ImGui.Text(Loc.T("D"));
             ImGui.NextColumn();
-            ImGui.Text("Complete");
+            ImGui.Text(Loc.T("Complete"));
             ImGui.NextColumn();
-            ImGui.Text("Current");
+            ImGui.Text(Loc.T("Current"));
             ImGui.NextColumn();
 
             ImGui.Separator();
@@ -142,7 +142,7 @@ namespace AdventurerInNeed {
                     
                     modified = ImGui.Checkbox($"###rouletteEnabled{r.RowId}", ref rCfg.Enabled) || modified;
                     if (ImGui.IsItemHovered()) {
-                        ImGui.SetTooltip($"Enable alerts for '{name}'.");
+                        ImGui.SetTooltip(Loc.F("Enable alerts for '{0}'.", name));
                     }
 
 
@@ -157,17 +157,17 @@ namespace AdventurerInNeed {
                     ImGui.NextColumn();
                     modified = ImGui.Checkbox($"###rouletteTankEnabled{r.RowId}", ref rCfg.Tank) || modified;
                     if (ImGui.IsItemHovered()) {
-                        ImGui.SetTooltip($"Show alerts when roulette changes to tank bonus.");
+                        ImGui.SetTooltip(Loc.T("Show alerts when roulette changes to tank bonus."));
                     }
                     ImGui.NextColumn();
                     modified = ImGui.Checkbox($"###rouletteHealerEnabled{r.RowId}", ref rCfg.Healer) || modified;
                     if (ImGui.IsItemHovered()) {
-                        ImGui.SetTooltip($"Show alerts when roulette changes to healer bonus.");
+                        ImGui.SetTooltip(Loc.T("Show alerts when roulette changes to healer bonus."));
                     }
                     ImGui.NextColumn();
                     modified = ImGui.Checkbox($"###rouletteDPSEnabled{r.RowId}", ref rCfg.DPS) || modified;
                     if (ImGui.IsItemHovered()) {
-                        ImGui.SetTooltip($"Show alerts when roulette changes to DPS bonus.");
+                        ImGui.SetTooltip(Loc.T("Show alerts when roulette changes to DPS bonus."));
                     }
                     ImGui.NextColumn();
 
@@ -175,18 +175,18 @@ namespace AdventurerInNeed {
                     
                     modified = ImGui.Checkbox($"###rouletteIncompleteOnly{r.RowId}", ref rCfg.OnlyIncomplete) || modified;
                     if (ImGui.IsItemHovered()) {
-                        ImGui.SetTooltip($"Only show alerts if roulette has not been completed today.");
+                        ImGui.SetTooltip(Loc.T("Only show alerts if roulette has not been completed today."));
                     }
                     
                     ImGui.SameLine();
                     
-                    ImGui.Text(plugin.IsRouletteComplete(r) ? "Yes" : "No");
+                    ImGui.Text(plugin.IsRouletteComplete(r) ? Loc.T("Yes") : Loc.T("No"));
                     
                     ImGui.NextColumn();
                     
                     if (plugin.LastPreferredRoleList != null) {
                         var currentRole = plugin.LastPreferredRoleList.Get(r.ContentRouletteRoleBonus.RowId);
-                        ImGui.Text(currentRole.ToString());
+                        ImGui.Text(currentRole.ToDisplayName());
                     }
 
                     ImGui.NextColumn();
