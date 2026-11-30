@@ -138,7 +138,8 @@ namespace AdventurerInNeed {
                         .Replace("Duty Roulette: ", "")
                         .Replace("DZufallsinhalt: ", "")
                         .Replace("Mission aléatoire : ", "")
-                        .Replace("コンテンツルーレット：", "");
+                        .Replace("コンテンツルーレット：", "")
+                        .Replace("隨機任務：", "");
                     
                     modified = ImGui.Checkbox($"###rouletteEnabled{r.RowId}", ref rCfg.Enabled) || modified;
                     if (ImGui.IsItemHovered()) {

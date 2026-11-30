@@ -34,18 +34,20 @@ ebbac55544	AdventurerInNeedConfig.cs	139	parser	-	DZufallsinhalt:
 abdee95e68	AdventurerInNeedConfig.cs	140	parser	-				
 b0c28492bb	AdventurerInNeedConfig.cs	141	parser	-	コンテンツルーレット：			
 a3e913beee	AdventurerInNeedConfig.cs	141	parser	-				
-abc2584e74	AdventurerInNeedConfig.cs	143	internal-id	-				
-4575e4bd90	AdventurerInNeedConfig.cs	145	translate	P1	Enable alerts for '{0}'.		啟用「{0}」的通知。	
-c728888163	AdventurerInNeedConfig.cs	158	internal-id	-				
-064dd796ee	AdventurerInNeedConfig.cs	160	translate	P1	Show alerts when roulette changes to tank bonus.	Duty Roulette=隨機任務#Addon:8605:0;Tank=防護職業#Addon:2784:0;Bonus=額外獎勵#Addon:3920:0	當隨機任務切換為防護職業額外獎勵時顯示通知。	
-1140992b0a	AdventurerInNeedConfig.cs	163	internal-id	-				
-12bc10e70a	AdventurerInNeedConfig.cs	165	translate	P1	Show alerts when roulette changes to healer bonus.	Duty Roulette=隨機任務#Addon:8605:0;Healer=治療職業#Addon:2785:0;Bonus=額外獎勵#Addon:3920:0	當隨機任務切換為治療職業額外獎勵時顯示通知。	
-64f062f93f	AdventurerInNeedConfig.cs	168	internal-id	-				
-ea6df47ea1	AdventurerInNeedConfig.cs	170	translate	P1	Show alerts when roulette changes to DPS bonus.	!DPS=單位傷害#Addon:511:0;DPS=進攻職業#Addon:2786:0;!DPS=物攻系#Addon:10670:0;Duty Roulette=隨機任務#Addon:8605:0;Bonus=額外獎勵#Addon:3920:0	當隨機任務切換為進攻職業額外獎勵時顯示通知。	
-3866700e8f	AdventurerInNeedConfig.cs	176	internal-id	-				
-a39d1ebbe6	AdventurerInNeedConfig.cs	178	translate	P1	Only show alerts if roulette has not been completed today.	Duty Roulette=隨機任務#Addon:8605:0	僅在今日尚未完成該隨機任務時顯示通知。	
-c191a63abc	AdventurerInNeedConfig.cs	183	translate	P1	Yes	Yes=是#Addon:576:0	是	
-420ccc438a	AdventurerInNeedConfig.cs	183	translate	P1	No	No=否#Addon:577:0	否	
+1bf297daa8	AdventurerInNeedConfig.cs	142	parser	-	隨機任務：			
+abc2584e74	AdventurerInNeedConfig.cs	142	internal-id	-				
+c728888163	AdventurerInNeedConfig.cs	144	internal-id	-				
+4575e4bd90	AdventurerInNeedConfig.cs	146	translate	P1	Enable alerts for '{0}'.		啟用「{0}」的通知。	
+1140992b0a	AdventurerInNeedConfig.cs	159	internal-id	-				
+064dd796ee	AdventurerInNeedConfig.cs	161	translate	P1	Show alerts when roulette changes to tank bonus.	Duty Roulette=隨機任務#Addon:8605:0;Tank=防護職業#Addon:2784:0;Bonus=額外獎勵#Addon:3920:0	當隨機任務切換為防護職業額外獎勵時顯示通知。	
+64f062f93f	AdventurerInNeedConfig.cs	164	internal-id	-				
+12bc10e70a	AdventurerInNeedConfig.cs	166	translate	P1	Show alerts when roulette changes to healer bonus.	Duty Roulette=隨機任務#Addon:8605:0;Healer=治療職業#Addon:2785:0;Bonus=額外獎勵#Addon:3920:0	當隨機任務切換為治療職業額外獎勵時顯示通知。	
+3866700e8f	AdventurerInNeedConfig.cs	169	internal-id	-				
+ea6df47ea1	AdventurerInNeedConfig.cs	171	translate	P1	Show alerts when roulette changes to DPS bonus.	!DPS=單位傷害#Addon:511:0;DPS=進攻職業#Addon:2786:0;!DPS=物攻系#Addon:10670:0;Duty Roulette=隨機任務#Addon:8605:0;Bonus=額外獎勵#Addon:3920:0	當隨機任務切換為進攻職業額外獎勵時顯示通知。	
+aa74888fcb	AdventurerInNeedConfig.cs	177	internal-id	-				
+a39d1ebbe6	AdventurerInNeedConfig.cs	179	translate	P1	Only show alerts if roulette has not been completed today.	Duty Roulette=隨機任務#Addon:8605:0	僅在今日尚未完成該隨機任務時顯示通知。	
+c191a63abc	AdventurerInNeedConfig.cs	184	translate	P1	Yes	Yes=是#Addon:576:0	是	
+420ccc438a	AdventurerInNeedConfig.cs	184	translate	P1	No	No=否#Addon:577:0	否	
 9f51c15488	PreferredRoleList.cs	15	translate	P1	Tank	Tank=防護職業#Addon:1082:0;!Tank=防護系#Addon:10669:0	防護職業	
 cf3648e7a4	PreferredRoleList.cs	16	translate	P1	Healer	Healer=治療職業#Addon:1083:0;!Healer=治療#Addon:4913:0	治療職業	
 560699cd48	PreferredRoleList.cs	17	translate	P1	DPS	!DPS=單位傷害#Addon:511:0;DPS=進攻職業#Addon:2786:0;!DPS=物攻系#Addon:10670:0	進攻職業	
