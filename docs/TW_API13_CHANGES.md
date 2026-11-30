@@ -2,15 +2,15 @@
 
 ## Lineage
 
-- Upstream: <https://github.com/Caraxi/AdventurerInNeed> (remote `origin`, default branch `master`).
+- Upstream: <https://github.com/Caraxi/AdventurerInNeed> (remote `upstream`, default branch `master`). The fork is remote `origin`.
 - Base: `4b78b5f1ab1e81d3ae9ce01f1512d1893dfb1d50` ("API13 / Update for 7.3", committed 2025-08-06). No tag. At this commit `AdventurerInNeed.csproj` uses `Microsoft.NET.Sdk` with `DalamudPackager` 13.0.0, `Version` 1.5.0.4, and Dalamud assemblies referenced through `DalamudLibPath`.
 - Evidence: the next upstream commit moving `Dalamud.NET.Sdk` is `54f1e686ffdd731708025c955865109249ddb073` ("Update for 7.4", 2025-12-18), whose first parent is the base. It replaces `Microsoft.NET.Sdk` and `DalamudPackager` 13.0.0 with `Dalamud.NET.Sdk/14.0.0`. Later upstream commits `3e7db5a` ("SDK 14.0.1") and `0d7ed21` ("API15") move further.
 - Other remotes compared: none.
-- Local commits on `api13`: none.
+- Local commits on `api13`: `4749f31` (the change below) and the record commits.
 
 ## Changes
 
-- `AdventurerInNeed.cs` (uncommitted): adds `using ContentRoulette = Lumina.Excel.Sheets.ContentRoulette;`. The FFXIVClientStructs build under `DalamudLibPath` defines `FFXIVClientStructs.FFXIV.Client.Game.UI.ContentRoulette`, and this file imports both that namespace and `Lumina.Excel.Sheets`, so the bare name is ambiguous; the alias binds it to the Lumina sheet. Whether the clash comes from the Taiwan API 13 ClientStructs specifically: Not recorded.
+- `AdventurerInNeed.cs` (`4749f31`): adds `using ContentRoulette = Lumina.Excel.Sheets.ContentRoulette;`. The FFXIVClientStructs build under `DalamudLibPath` defines `FFXIVClientStructs.FFXIV.Client.Game.UI.ContentRoulette`, and this file imports both that namespace and `Lumina.Excel.Sheets`, so the bare name is ambiguous; the alias binds it to the Lumina sheet. Whether the clash comes from the Taiwan API 13 ClientStructs specifically: Not recorded.
 
 ## Build and package
 
