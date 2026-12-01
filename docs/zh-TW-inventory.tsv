@@ -46,47 +46,50 @@ aa74888fcb	AdventurerInNeedConfig.cs	173	internal-id	-
 a39d1ebbe6	AdventurerInNeedConfig.cs	175	translate	P1	Only show alerts if roulette has not been completed today.	Duty Roulette=隨機任務#Addon:8605:0	僅在今日尚未完成該隨機任務時顯示通知。	
 c191a63abc	AdventurerInNeedConfig.cs	180	translate	P1	Yes	Yes=是#Addon:576:0	是	
 420ccc438a	AdventurerInNeedConfig.cs	180	translate	P1	No	No=否#Addon:577:0	否	
-bc36207bb1	AdventurerInNeedConfig.cs	214	translate	P1	Any		任意	
-da3326e7fe	AdventurerInNeedConfig.cs	215	translate	P1	Debug		除錯	
-6738c98940	AdventurerInNeedConfig.cs	216	translate	P1	Urgent	Urgent=緊急#Addon:2251:0	緊急	
-40de90fe79	AdventurerInNeedConfig.cs	217	translate	P1	Notice		通知	
-58a8206cd8	AdventurerInNeedConfig.cs	218	translate	P1	Say	Say=說話#Addon:1907:0	說話	
-4bea53da2f	AdventurerInNeedConfig.cs	219	translate	P1	Shout	Shout=喊話#Addon:1908:0	喊話	
-1ba9610424	AdventurerInNeedConfig.cs	220	translate	P1	TellOutgoing	Tell=悄悄話#Addon:1909:0	發送的悄悄話	
-38c038837a	AdventurerInNeedConfig.cs	221	translate	P1	Tell	Tell=悄悄話#Addon:1909:0	悄悄話	
-acec4beaa5	AdventurerInNeedConfig.cs	222	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	
-6ee83249a6	AdventurerInNeedConfig.cs	223	translate	P1	Alliance	Alliance=團隊#Addon:1932:0	團隊	
-17c84fdeff	AdventurerInNeedConfig.cs	224	translate	P1	Linkshell 1	Linkshell [1]=通訊貝1#Addon:4500:0	通訊貝1	
-fee1b441c5	AdventurerInNeedConfig.cs	225	translate	P1	Linkshell 2	Linkshell [2]=通訊貝2#Addon:4501:0	通訊貝2	
-0c772bbe1c	AdventurerInNeedConfig.cs	226	translate	P1	Linkshell 3	Linkshell [3]=通訊貝3#Addon:4502:0	通訊貝3	
-bac56755d1	AdventurerInNeedConfig.cs	227	translate	P1	Linkshell 4	Linkshell [4]=通訊貝4#Addon:4503:0	通訊貝4	
-60dd6a9d36	AdventurerInNeedConfig.cs	228	translate	P1	Linkshell 5	Linkshell [5]=通訊貝5#Addon:4504:0	通訊貝5	
-8471d96c4b	AdventurerInNeedConfig.cs	229	translate	P1	Linkshell 6	Linkshell [6]=通訊貝6#Addon:4505:0	通訊貝6	
-6e4a431b36	AdventurerInNeedConfig.cs	230	translate	P1	Linkshell 7	Linkshell [7]=通訊貝7#Addon:4506:0	通訊貝7	
-04dc15f75b	AdventurerInNeedConfig.cs	231	translate	P1	Linkshell 8	Linkshell [8]=通訊貝8#Addon:4507:0	通訊貝8	
-0b054d9cb4	AdventurerInNeedConfig.cs	232	translate	P1	Free Company	Free Company=公會#Addon:1933:0	公會	
-81baf661a1	AdventurerInNeedConfig.cs	233	translate	P1	Novice Network	Novice Network=新人頻道#Addon:4508:0	新人頻道	
-3b2f10f63d	AdventurerInNeedConfig.cs	234	translate	P1	Custom Emotes	Emotes=情感動作#Addon:1911:0	自訂情感動作	
-aaeda9135b	AdventurerInNeedConfig.cs	235	translate	P1	Standard Emotes	Emotes=情感動作#Addon:1911:0	標準情感動作	
-65229bd8db	AdventurerInNeedConfig.cs	236	translate	P1	Yell	Yell=呼喊#Addon:1931:0	呼喊	
-d80c4378b1	AdventurerInNeedConfig.cs	237	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	
-0e7952d7dc	AdventurerInNeedConfig.cs	238	translate	P1	PvP Team	PvP Team=戰隊#Addon:4398:0	戰隊	
-f3a6bcc33d	AdventurerInNeedConfig.cs	239	translate	P1	Echo	Echo=默語#Addon:1912:0	默語	
-5ba208782a	AdventurerInNeedConfig.cs	240	translate	P1	SystemError		系統錯誤	
-94a08af5e8	AdventurerInNeedConfig.cs	241	translate	P1	SystemMessage	System Messages=系統資訊#Addon:1913:0	系統資訊	
-1b8de19329	AdventurerInNeedConfig.cs	242	translate	P1	GatheringSystemMessage	Gathering System Messages=採集系統資訊#Addon:1915:0	採集系統資訊	
-14e98e26f7	AdventurerInNeedConfig.cs	243	translate	P1	ErrorMessage	Error Messages=錯誤資訊#Addon:1916:0	錯誤資訊	
-111c471cbf	AdventurerInNeedConfig.cs	244	translate	P1	NPCDialogue	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話	
-bdb7596644	AdventurerInNeedConfig.cs	245	translate	P1	NPCDialogueAnnouncements	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話公告	
-a7336480a0	AdventurerInNeedConfig.cs	246	translate	P1	RetainerSale	Retainer=僱員#Addon:532:0	僱員販售	
-01062706bc	AdventurerInNeedConfig.cs	247	translate	P1	Crossworld Linkshell 1	Cross-world Linkshell [1]=跨界通訊貝1#Addon:4397:0	跨界通訊貝1	
-39eed739f0	AdventurerInNeedConfig.cs	248	translate	P1	Crossworld Linkshell 2	Cross-world Linkshell [2]=跨界通訊貝2#Addon:8390:0	跨界通訊貝2	
-e8035098fe	AdventurerInNeedConfig.cs	249	translate	P1	Crossworld Linkshell 3	Cross-world Linkshell [3]=跨界通訊貝3#Addon:8391:0	跨界通訊貝3	
-b027f5d2bd	AdventurerInNeedConfig.cs	250	translate	P1	Crossworld Linkshell 4	Cross-world Linkshell [4]=跨界通訊貝4#Addon:8392:0	跨界通訊貝4	
-c93ae9b7bf	AdventurerInNeedConfig.cs	251	translate	P1	Crossworld Linkshell 5	Cross-world Linkshell [5]=跨界通訊貝5#Addon:8393:0	跨界通訊貝5	
-f628c3c336	AdventurerInNeedConfig.cs	252	translate	P1	Crossworld Linkshell 6	Cross-world Linkshell [6]=跨界通訊貝6#Addon:8394:0	跨界通訊貝6	
-dc5b5e8ea7	AdventurerInNeedConfig.cs	253	translate	P1	Crossworld Linkshell 7	Cross-world Linkshell [7]=跨界通訊貝7#Addon:8395:0	跨界通訊貝7	
-c81d7b5176	AdventurerInNeedConfig.cs	254	translate	P1	Crossworld Linkshell 8	Cross-world Linkshell [8]=跨界通訊貝8#Addon:8396:0	跨界通訊貝8	
+bc36207bb1	AdventurerInNeedConfig.cs	215	translate	P1	Any		任意	
+da3326e7fe	AdventurerInNeedConfig.cs	216	translate	P1	Debug		除錯	
+6738c98940	AdventurerInNeedConfig.cs	217	translate	P1	Urgent	Urgent=緊急#Addon:2251:0	緊急	
+40de90fe79	AdventurerInNeedConfig.cs	218	translate	P1	Notice		通知	
+58a8206cd8	AdventurerInNeedConfig.cs	219	translate	P1	Say	Say=說話#Addon:1907:0	說話	
+4bea53da2f	AdventurerInNeedConfig.cs	220	translate	P1	Shout	Shout=喊話#Addon:1908:0	喊話	
+1ba9610424	AdventurerInNeedConfig.cs	221	translate	P1	TellOutgoing	Tell=悄悄話#Addon:1909:0	發送的悄悄話	
+38c038837a	AdventurerInNeedConfig.cs	222	translate	P1	Tell	Tell=悄悄話#Addon:1909:0	悄悄話	
+acec4beaa5	AdventurerInNeedConfig.cs	223	translate	P1	Party	Party=小隊#Addon:1910:0	小隊	
+6ee83249a6	AdventurerInNeedConfig.cs	224	translate	P1	Alliance	Alliance=團隊#Addon:1932:0	團隊	
+17c84fdeff	AdventurerInNeedConfig.cs	225	translate	P1	Linkshell 1	Linkshell [1]=通訊貝1#Addon:4500:0	通訊貝1	
+fee1b441c5	AdventurerInNeedConfig.cs	226	translate	P1	Linkshell 2	Linkshell [2]=通訊貝2#Addon:4501:0	通訊貝2	
+0c772bbe1c	AdventurerInNeedConfig.cs	227	translate	P1	Linkshell 3	Linkshell [3]=通訊貝3#Addon:4502:0	通訊貝3	
+bac56755d1	AdventurerInNeedConfig.cs	228	translate	P1	Linkshell 4	Linkshell [4]=通訊貝4#Addon:4503:0	通訊貝4	
+60dd6a9d36	AdventurerInNeedConfig.cs	229	translate	P1	Linkshell 5	Linkshell [5]=通訊貝5#Addon:4504:0	通訊貝5	
+8471d96c4b	AdventurerInNeedConfig.cs	230	translate	P1	Linkshell 6	Linkshell [6]=通訊貝6#Addon:4505:0	通訊貝6	
+6e4a431b36	AdventurerInNeedConfig.cs	231	translate	P1	Linkshell 7	Linkshell [7]=通訊貝7#Addon:4506:0	通訊貝7	
+04dc15f75b	AdventurerInNeedConfig.cs	232	translate	P1	Linkshell 8	Linkshell [8]=通訊貝8#Addon:4507:0	通訊貝8	
+0b054d9cb4	AdventurerInNeedConfig.cs	233	translate	P1	Free Company	Free Company=公會#Addon:1933:0	公會	
+81baf661a1	AdventurerInNeedConfig.cs	234	translate	P1	Novice Network	Novice Network=新人頻道#Addon:4508:0	新人頻道	
+3b2f10f63d	AdventurerInNeedConfig.cs	235	translate	P1	Custom Emotes	Emotes=情感動作#Addon:1911:0	自訂情感動作	
+aaeda9135b	AdventurerInNeedConfig.cs	236	translate	P1	Standard Emotes	Emotes=情感動作#Addon:1911:0	標準情感動作	
+65229bd8db	AdventurerInNeedConfig.cs	237	translate	P1	Yell	Yell=呼喊#Addon:1931:0	呼喊	
+0e7952d7dc	AdventurerInNeedConfig.cs	239	translate	P1	PvP Team	PvP Team=戰隊#Addon:4398:0	戰隊	
+f3a6bcc33d	AdventurerInNeedConfig.cs	240	translate	P1	Echo	Echo=默語#Addon:1912:0	默語	
+5ba208782a	AdventurerInNeedConfig.cs	241	translate	P1	SystemError		系統錯誤	
+94a08af5e8	AdventurerInNeedConfig.cs	242	translate	P1	SystemMessage	System Messages=系統資訊#Addon:1913:0	系統資訊	
+1b8de19329	AdventurerInNeedConfig.cs	243	translate	P1	GatheringSystemMessage	Gathering System Messages=採集系統資訊#Addon:1915:0	採集系統資訊	
+14e98e26f7	AdventurerInNeedConfig.cs	244	translate	P1	ErrorMessage	Error Messages=錯誤資訊#Addon:1916:0	錯誤資訊	
+111c471cbf	AdventurerInNeedConfig.cs	245	translate	P1	NPCDialogue	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話	
+bdb7596644	AdventurerInNeedConfig.cs	246	translate	P1	NPCDialogueAnnouncements	NPC Dialogue=NPC角色對話#Addon:1917:0	NPC角色對話公告	
+a7336480a0	AdventurerInNeedConfig.cs	247	translate	P1	RetainerSale	Retainer=僱員#Addon:532:0	僱員販售	
+01062706bc	AdventurerInNeedConfig.cs	248	translate	P1	Crossworld Linkshell 1	Cross-world Linkshell [1]=跨界通訊貝1#Addon:4397:0	跨界通訊貝1	
+39eed739f0	AdventurerInNeedConfig.cs	249	translate	P1	Crossworld Linkshell 2	Cross-world Linkshell [2]=跨界通訊貝2#Addon:8390:0	跨界通訊貝2	
+e8035098fe	AdventurerInNeedConfig.cs	250	translate	P1	Crossworld Linkshell 3	Cross-world Linkshell [3]=跨界通訊貝3#Addon:8391:0	跨界通訊貝3	
+b027f5d2bd	AdventurerInNeedConfig.cs	251	translate	P1	Crossworld Linkshell 4	Cross-world Linkshell [4]=跨界通訊貝4#Addon:8392:0	跨界通訊貝4	
+c93ae9b7bf	AdventurerInNeedConfig.cs	252	translate	P1	Crossworld Linkshell 5	Cross-world Linkshell [5]=跨界通訊貝5#Addon:8393:0	跨界通訊貝5	
+f628c3c336	AdventurerInNeedConfig.cs	253	translate	P1	Crossworld Linkshell 6	Cross-world Linkshell [6]=跨界通訊貝6#Addon:8394:0	跨界通訊貝6	
+dc5b5e8ea7	AdventurerInNeedConfig.cs	254	translate	P1	Crossworld Linkshell 7	Cross-world Linkshell [7]=跨界通訊貝7#Addon:8395:0	跨界通訊貝7	
+c81d7b5176	AdventurerInNeedConfig.cs	255	translate	P1	Crossworld Linkshell 8	Cross-world Linkshell [8]=跨界通訊貝8#Addon:8396:0	跨界通訊貝8	
+5a7d69f475	AdventurerInNeedConfig.cs	261	translate	P1	Cross-world Party	Cross-world Party=跨界組隊#Addon:10902:0	跨界組隊	CrossParty; Dalamud names it Party, which renders Party
+93ff689e88	AdventurerInNeedConfig.cs	262	internal-id	-	Cross-world Party			compared with Loc.T result to detect an untranslated key
+298717ebfb	AdventurerInNeedConfig.cs	262	preserve	-	Party			English rendering of CrossParty, as upstream (Dalamud FancyName)
+f536986167	AdventurerInNeedConfig.cs	262	internal-id	-	###Party			
 9f51c15488	PreferredRoleList.cs	15	translate	P1	Tank	Tank=防護職業#Addon:1082:0;!Tank=防護系#Addon:10669:0	防護職業	
 cf3648e7a4	PreferredRoleList.cs	16	translate	P1	Healer	Healer=治療職業#Addon:1083:0;!Healer=治療#Addon:4913:0	治療職業	
 560699cd48	PreferredRoleList.cs	17	translate	P1	DPS	!DPS=單位傷害#Addon:511:0;DPS=進攻職業#Addon:2786:0;!DPS=物攻系#Addon:10670:0	進攻職業	
